@@ -31,7 +31,7 @@ images/icons/       логотип и иконки (SVG)
 
 | Требование | Где в коде |
 |---|---|
-| Семантика | `header`, `nav`, `main`, `section`, `article`, `footer`, один `h1`, у каждой секции свой `h2` |
+| Семантика | `header`, `nav`, `main`, `section`, `article`, `footer`, один `h1` на первом экране, у остальных секций — `h2` |
 | Контейнер | `.container { max-width: 1220px; margin: 0 auto; padding: 0 20px; }` |
 | Flexbox | шапка `.header__inner`, меню `.menu`, блоки `.about__inner` и `.program__inner`, карточки блога |
 | Grid | `.tours__grid` (3 карточки в ряд), `.blog__grid`, `.gallery` (широкие фото — `grid-column: span 2`), `.search`, `.footer__grid` |
